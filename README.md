@@ -32,7 +32,19 @@ grab. — музыкальный плеер из Телеграма, тепер�
 
 ## Проверить файл
 
-У каждой версии есть `SHA256SUMS.txt` с контрольными суммами. Сравни со своим файлом:
+У каждой версии есть `SHA256SUMS.txt` с контрольными суммами. Для 1.0.0:
+
+```
+54404561c672d02e576fe74d684687836aeab194708b0e3ea3e83ec47f811342  grab-linux.AppImage
+ea1ecaf7c6eaf4f7b4b9cd99107c2748b337e432f2df14eafc09289530e3fabd  grab-linux.deb
+c62ab86001f9304fdcc8a83db49d5a7f598379daf98d27babb823673073bacb7  grab-linux.pacman
+e66538a561e631d8d41041082dce9e2165de5a2663bafbd8ee153dc9039420f1  grab-mac-arm64.dmg
+4a4630bcd8cc22ce2df7dd8fab25ce5a83337db9d04d6310188fa356c2be5149  grab-mac-x64.dmg
+239f1648abd1503b6ee12f399feaabeca3f72e16959afe60f71e872ba5e42d3d  grab-windows-setup.exe
+f7738bb34dae24786580d7883914ecfac73e31f6654bf475db1a8816a001c4e2  grab-windows-setup.exe.blockmap
+```
+
+Сравни со своим файлом:
 
 - Mac / Linux: `shasum -a 256 grab-mac-arm64.dmg`
 - Windows (PowerShell): `Get-FileHash grab-windows-setup.exe`
